@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Валютын ханшийн самбар — Худалдаанд</title>
+<meta name="description" content="Валют арилжааны газарт зориулсан ханшийн дэлгэцийн программ. Гар утаснаас ханшаа солино, Facebook зураг татна.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="brand">
+      <span class="brand-mark">₮</span>
+      <span>Ханшийн самбар<small>ВАЛЮТЫН ДЭЛГЭЦ</small></span>
+    </div>
+    <a class="btn btn-gold" href="#holboo">Худалдаж авах</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Валют арилжааны газарт зориулав</span>
+      <h1>Ханшаа <span class="accent">гар утаснаас</span> солиод, дэлгэцэндээ шууд харуул</h1>
+      <p class="lead">Валютын ханшийн тансаг дэлгэц + удирдах хуудас. Программ мэдэхгүй хүн ч утгыг шивээд л ханшаа шинэчилнэ. Дэлгэц өөрөө шинэчлэгдэнэ.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#holboo">Үнэ ба захиалга</a>
+        <a class="btn btn-ghost" href="#features">Боломжуудыг үзэх</a>
+      </div>
+      <ul class="hero-bullets">
+        <li><span class="tick">✓</span><span><b>Суулгах шаардлагагүй</b> — хөтчөөр нээгээд л ажиллана.</span></li>
+        <li><span class="tick">✓</span><span><b>Интернэтгүй ч</b> дотоод сүлжээнд ажиллана (эсвэл онлайн байршуулж болно).</span></li>
+        <li><span class="tick">✓</span><span><b>Facebook-т тавих зураг</b> нэг товшилтоор татна.</span></li>
+      </ul>
+    </div>
+
+    <div class="board-frame">
+      <div class="board">
+        <div class="board-top">
+          <div class="board-brand"><span class="m">₮</span><b>ВАЛЮТЫН ХАНШ</b></div>
+          <div class="board-clock"><div class="t" id="clk">--:--:--</div><div class="d" id="dte"></div></div>
+        </div>
+        <div class="cols">
+          <div id="c1"></div>
+          <div class="col-div"></div>
+          <div id="c2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip wrap" style="border-radius:14px;">
+  <span>Тохирох газрууд:</span>
+  <span><b>Валют арилжаа</b></span>
+  <span><b>Ломбард</b></span>
+  <span><b>Банкны салбар</b></span>
+  <span><b>Зочид буудал</b></span>
+  <span><b>Дэлгүүр · Duty free</b></span>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Боломжууд</span>
+      <h2>Танд хэрэгтэй бүх зүйл, энгийнээр</h2>
+      <p>Хамгийн энгийн ажилтан ч ойлгохоор бүтээсэн. Доор бүх функцийг жишээтэй тайлбарлав.</p>
+    </div>
+
+    <div class="features">
+
+      <div class="card">
+        <div class="ico">🖥️</div>
+        <h3>Тансаг харагдах дэлгэц</h3>
+        <p>Хар хөх, алтан өнгийн мэргэжлийн загвар. Жинхэнэ цаг, тухайн өдрийн огноо, ханш өсвөл ногоон ▲, буурвал улаан ▼ сумтай. Дэлгэц (ТВ, монитор) дээр том харагдана.</p>
+      </div>
+
+      <div class="card">
+        <div class="ico">⚡</div>
+        <h3>Хормын зуур засвар</h3>
+        <p>Удирдах хуудсанд утгаа шивэхэд <b>шууд хадгалагдана</b> — тусдаа “Хадгалах” дарах ч шаардлагагүй. Дэлгэц дээрх самбар өөрөө шинэчлэгдэнэ.</p>
+        <div class="mock">
+          <div class="mock-row">
+            <span class="mini-flag" data-fl="US"></span>
+            <span style="font-weight:800">USD</span>
+            <span class="inp g">3600</span>
+            <span class="inp r">3605</span>
+            <span class="saved">● Хадгалагдлаа</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ico">🚩</div>
+        <h3>257 улсын туг</h3>
+        <p>Валют нэмэхдээ жагсаалтаас улсаа сонгоход туг нь өөрөө орно. Дэлхийн бараг бүх улсын туг доторх бэлэн — интернэт шаардахгүй.</p>
+        <div class="mock">
+          <div class="flag-wall" id="wall"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ico">📷</div>
+        <h3>Facebook зураг татах</h3>
+        <p>Өнөөдрийн ханшаар зураг үүсгээд <b>PNG татна</b>. Пост, стори, линк хуваалцах — Facebook-ийн стандарт 4 хэмжээ бэлэн.</p>
+        <div class="sizes">
+          <div class="chip"><div class="box" style="width:44px;height:44px"></div><small>1080×1080</small></div>
+          <div class="chip"><div class="box" style="width:56px;height:29px"></div><small>1200×630</small></div>
+          <div class="chip"><div class="box" style="width:38px;height:47px"></div><small>1080×1350</small></div>
+          <div class="chip"><div class="box" style="width:27px;height:47px"></div><small>Стори</small></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ico">🔒</div>
+        <h3>Нууц үгтэй хамгаалалт</h3>
+        <p>Удирдах хуудсанд зөвхөн та нэвтэрнэ. Гаднаас хэн ч ханшийг өөрчилж чадахгүй — үзэгчид зөвхөн харна.</p>
+      </div>
+
+      <div class="card">
+        <div class="ico">📱</div>
+        <h3>Утас, таблетад тохирно</h3>
+        <p>Ханшаа кассын компьютер, гар утас, таблет — алинаас нь ч солино. Дэлгэц бүрд өөрөө тохирч байрлана.</p>
+      </div>
+
+      <div class="card wide">
+        <div class="ico">🌐</div>
+        <h3>Хүссэн газраа байршуулна</h3>
+        <p>Таны нөхцөлд тааруулна — гурван арга бүгд бэлэн:</p>
+        <div class="deploys">
+          <div class="deploy"><div class="ico">💻</div><b>Өөрийн компьютер</b><small>Дэлгүүр дотроо, интернэтгүй, дотоод сүлжээнд.</small></div>
+          <div class="deploy"><div class="ico">🖧</div><b>Өөрийн сервер (VPS)</b><small>Docker-оор, өөрийн домэйн + SSL-тэй.</small></div>
+          <div class="deploy"><div class="ico">☁️</div><b>Онлайн (Vercel)</b><small>Интернэтэд, хаанаас ч нээж харагдана.</small></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-2); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Хэрхэн ажилладаг вэ</span>
+      <h2>Гурван алхам, тэгээд бэлэн</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Удирдах хуудсаа нээх</h3>
+        <p>Нууц үгээ оруулаад орно. Бүх валют жагсаалтаар харагдана.</p>
+      </div>
+      <div class="step">
+        <h3>Ханшаа шивэх</h3>
+        <p>Авах / зарах утгыг шинэчилнэ. Автоматаар хадгалагдана.</p>
+      </div>
+      <div class="step">
+        <h3>Дэлгэцэндээ гаргах</h3>
+        <p>Самбар өөрөө шинэчлэгдэнэ. Хүсвэл зургийг Facebook-т тавина.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="holboo">
+  <div class="wrap">
+    <div class="cta">
+      <span class="eyebrow">Захиалга</span>
+      <h2 style="font-size:clamp(26px,3.4vw,36px); margin:12px 0 18px;">Өөрийн газрын ханшийн самбартай болоорой</h2>
+      <div class="price">[ ҮНЭ ]<span class="unit"> ₮</span></div>
+      <p class="note-edit">↑ Үнэ болон холбоо барих мэдээллээ надад өгвөл энд оруулна</p>
+      <div class="contact-row">
+        <a class="btn btn-gold" href="tel:+976">📞 [ Утасны дугаар ]</a>
+        <a class="btn btn-ghost" href="#">💬 Facebook хуудас</a>
+      </div>
+      <p style="color:var(--text-dim); font-size:14px; margin-top:22px;">Суулгаж, тохируулж, ажилтныг сургаж өгнө. Дараа нь өөрсдөө хялбар ажиллуулна.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Валютын ханшийн самбар · Локал ба онлайн ажиллагаа · SQLite өгөгдлийн сан</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
